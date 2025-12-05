@@ -1,0 +1,25 @@
+.container{
+  display: flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background-image: url("https://cdn.wallpapersafari.com/46/72/mqD8T0.jpg");
+  background-repeat:no-repeat;
+  background-size:cover;
+}
+
+.message{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%,-50%);
+  background-color: rgba(255,255,255,0.8);
+  padding:20px;
+  border-radius:5px;
+  animation:fade-in 1s ease-out;
+}
+
+@keyframes fade-in{
+  from{ opacity:0 ;}
+  to{ opacity:1;}
+}
